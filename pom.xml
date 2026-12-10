@@ -427,7 +427,7 @@
         <build.helper.plugin.version>3.4.0</build.helper.plugin.version>
 
         <nucleus.version>2.10.0-SNAPSHOT</nucleus.version>
-        <testcontainers.version>1.17.6</testcontainers.version>
+        <testcontainers.version>1.21.4</testcontainers.version>
         <junit.version>5.9.2</junit.version>
 
         <skipTests>false</skipTests>
